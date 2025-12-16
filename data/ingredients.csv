@@ -1,0 +1,9 @@
+ingredient_id,name,unit,cost_per_unit
+1,Farinha,kg,4.0
+2,Açúcar,kg,3.0
+3,Ovos,un,0.8
+4,Chocolate,kg,22.0
+5,Leite,L,4.5
+6,Manteiga,kg,15.0
+7,Coco,kg,12.0
+8,Frutas,kg,8.0

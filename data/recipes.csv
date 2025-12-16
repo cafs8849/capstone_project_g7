@@ -1,0 +1,11 @@
+recipe_id,name,rendimento,oven_kw,oven_time_h
+1,Bolo de Chocolate,8,2.5,1.5
+2,Bolo de Cenoura,10,2.5,1.2
+3,Bolo de Laranja,9,2.0,1.0
+4,Bolo de Limão,9,2.0,1.0
+5,Bolo de Coco,8,2.3,1.3
+6,Bolo de Morango,8,2.5,1.4
+7,Bolo de Baunilha,10,2.2,1.1
+8,Bolo Red Velvet,8,2.8,1.6
+9,Bolo de Milho,12,2.0,1.2
+10,Bolo de Banana,10,2.1,1.1
